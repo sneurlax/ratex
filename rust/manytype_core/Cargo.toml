@@ -10,7 +10,7 @@ prost = { workspace = true }
 ed25519-dalek = { version = "2", features = ["rand_core"] }
 aes-gcm = "0.10"
 bip39 = "2"
-hmac = "0.12"
+hmac = "0.13"
 sha2 = "0.10"
 rand = "0.9"
 hex = { workspace = true }
