@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - name: Checkout ManyType
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: ManyType
       - name: Require dependency checkout token
@@ -27,7 +27,7 @@ jobs:
             exit 1
           fi
       - name: Checkout pinned ManyUI
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: sneurlax/manyui
           ref: 7d0fc083eff35c2b5c035d4328f5ed2d6845ced2
