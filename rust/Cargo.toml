@@ -26,6 +26,6 @@ rcgen = "0.14"
 toml = "1"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
-rand = "0.9"
+rand = "0.10"
 libp2p-identity = { version = "0.2.13", default-features = false }
 libp2p-tls = "0.6.2"

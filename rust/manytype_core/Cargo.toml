@@ -12,7 +12,7 @@ aes-gcm = "0.10"
 bip39 = "2"
 hmac = "0.12"
 sha2 = "0.10"
-rand = "0.9"
+rand = "0.10"
 hex = { workspace = true }
 bs58 = "0.5.1"
 anyhow = { workspace = true }
